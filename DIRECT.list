@@ -13,6 +13,11 @@ OR,((PROCESS-NAME,BitComet),(PROCESS-NAME,DownloadService),(PROCESS-NAME,Downie*
 # 远程控制直连规则
 OR,((DOMAIN-SUFFIX,asklink.com),(DOMAIN-SUFFIX,todesk.com),(DOMAIN-SUFFIX,todesk.net),(DOMAIN-SUFFIX,todesk.cn))
 
+# Wise
+DOMAIN,api.wise.com
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com
+
 #Windows-ToDesk
 PROCESS-NAME,ToDesk_Setup
 PROCESS-NAME,ToDesk_Session
