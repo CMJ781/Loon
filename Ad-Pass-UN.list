@@ -11,8 +11,6 @@ DOMAIN,dl.google.com
 DOMAIN,dl.l.google.com
 DOMAIN,update.googleapis.com
 DOMAIN,translate.googleapis.com
-DOMAIN-SUFFIX,s.youtube.com
-DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,googleadservices.com
 
 # > Firebase Cloud Messaging
