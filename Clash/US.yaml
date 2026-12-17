@@ -8,16 +8,15 @@ payload:
   - DOMAIN-SUFFIX,linear.tv.apple.com
   - DOMAIN-SUFFIX,cubox.cc
   - DOMAIN-SUFFIX,getupnote.com
-  - DOMAIN-SUFFIX,neat-reader.com
   - DOMAIN-KEYWORD,neat-reader
   - IP-CIDR,208.54.0.0/16,no-resolve
   - DOMAIN,ns.sipgeo.t-mobile.com
   - DOMAIN,ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
   - DOMAIN,tmobilees.mpeasylink.com
-  - DOMAIN-KEYWORD,voice
+  - DOMAIN-SUFFIX,voice.google.com
+  - DOMAIN-SUFFIX,telephony.goog
+  - DOMAIN,lens.l.google.com
   - IP-CIDR,216.239.36.145/32,no-resolve
-  - DOMAIN,voice.telephony.goog
-  - DOMAIN-KEYWORD,voice.telephon
   - USER-AGENT,com.google.GVDiale*
   - USER-AGENT,VoiceAp*
   - USER-AGENT,*WeatherFoundation*
@@ -26,7 +25,6 @@ payload:
   - DOMAIN-SUFFIX,nexgen.bz
   - DOMAIN-SUFFIX,warnermediacdn.com
   - DOMAIN-SUFFIX,vercel.app
-  - DOMAIN-SUFFIX,akamaized.net
   - DOMAIN-SUFFIX,getaj.net
   - DOMAIN-SUFFIX,xxip9.top
   - DOMAIN-SUFFIX,rc-back.com
